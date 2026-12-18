@@ -6,6 +6,6 @@ El archivo es una versión de prueba y requiere firma personal antes de instalar
 
 ## Avisos
 
-En iOS o iPadOS 16.4 o posterior, abre [GLM Avisos](https://glm-ios-avisos.oscarespro1324.workers.dev/) en Safari y elige Compartir → Añadir a pantalla de inicio. Abre el nuevo icono y activa las notificaciones. Puedes vincular los avisos de mensajes desde la guía de GLM o en Ajustes → Avisos → Avisos web de iOS.
+En iOS o iPadOS 16.4 o posterior, abre [GLM Avisos](https://glm-ios-avisos.pages.dev/) en Safari y elige Compartir → Añadir a pantalla de inicio. Abre el nuevo icono y activa las notificaciones. Puedes vincular los avisos de mensajes desde la guía de GLM o en Ajustes → Avisos → Avisos web de iOS.
 
 Este repositorio solo distribuye la versión más reciente. Dentro de cada publicación, el archivo para instalar es **GLM.ipa**.
